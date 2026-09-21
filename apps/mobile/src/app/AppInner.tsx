@@ -1210,14 +1210,14 @@ function AppInner() {
                 style={s.input}
                 value={profile.firstName || ''}
                 onChangeText={(x) => setProfile({ ...profile, firstName: x })}
-                placeholder="Anand"
+                placeholder="Aadhya"
               />
               <Text style={s.label}>Last name</Text>
               <TextInput
                 style={s.input}
                 value={profile.lastName || ''}
                 onChangeText={(x) => setProfile({ ...profile, lastName: x })}
-                placeholder="BS"
+                placeholder="B"
               />
               <Text style={s.label}>Nickname</Text>
               <TextInput

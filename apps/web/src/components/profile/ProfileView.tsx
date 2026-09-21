@@ -71,7 +71,7 @@ export function Profile({ profile, setProfile }: ProfileProps) {
           <input
             value={profile.firstName || ''}
             onChange={(e) => set('firstName', e.target.value)}
-            placeholder="Anand"
+            placeholder="Aadhya"
           />
         </label>
         <label>
@@ -79,7 +79,7 @@ export function Profile({ profile, setProfile }: ProfileProps) {
           <input
             value={profile.lastName || ''}
             onChange={(e) => set('lastName', e.target.value)}
-            placeholder="BS"
+            placeholder="B"
           />
         </label>
         <label>
