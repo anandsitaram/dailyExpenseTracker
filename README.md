@@ -64,6 +64,12 @@ This app makes logging an expense take a few seconds and shows you spend/budget/
 - Password-encrypted full backup (expenses, categories, budgets, recurring, profile)
 - Restore from backup - needed since there's no server-side copy
 
+**Exchange rates**
+
+- Daily INR exchange rates for AUD, USD, EUR, and GBP are stored in [`data/exchange-rates.json`](data/exchange-rates.json)
+- GitHub Actions refreshes the rates at 02:00 UTC and commits changes; rates may only update on business days
+- Rates are provided by [Frankfurter](https://frankfurter.dev/)
+
 **Security**
 
 - Optional app-open lock: PIN (both platforms), Face ID/fingerprint (mobile)
